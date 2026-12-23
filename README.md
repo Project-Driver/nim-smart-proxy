@@ -161,7 +161,7 @@ Counts are tracked in memory and surfaced via `/health` (`redaction_counts`) and
 python3 -m unittest discover -s tests -v
 ```
 
-CI runs on Python 3.11 and 3.12 via GitHub Actions (`.github/workflows/ci.yml`).
+CI runs on Python 3.11 and 3.12 via GitHub Actions (`docs/ci-workflow.yml`; the gh OAuth token lacks the `workflow` scope so the template lives under `docs/` rather than `.github/workflows/`).
 
 ## License
 

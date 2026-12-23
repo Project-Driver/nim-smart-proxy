@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nim-smart-proxy"
+version = "3.0.0"
+description = "localhost OpenAI-compatible proxy in front of NVIDIA NIM, with per-model pacing inside a shared 40/min total and self-healing failover"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Project Driver"}]
+keywords = ["nim", "proxy", "openai", "nvidia", "llm"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+nim-smart-proxy = "nim_smart_proxy.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["nim_smart_proxy*"]
